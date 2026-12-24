@@ -1,0 +1,74 @@
+[
+  {
+    "house_id": "House1",
+    "raw_rows": 6960008,
+    "issues_rows_removed": 58183,
+    "outlier_rows_removed": 165,
+    "valid_rows": 6901660,
+    "valid_rows_pct": 99.16,
+    "total_days_seen": 579,
+    "clean_days_kept": 553,
+    "partial_days_flagged": 26,
+    "clean_total_kwh_measured": 6337.42
+  },
+  {
+    "house_id": "House2",
+    "raw_rows": 5733526,
+    "issues_rows_removed": 28444,
+    "outlier_rows_removed": 17,
+    "valid_rows": 5705065,
+    "valid_rows_pct": 99.5,
+    "total_days_seen": 491,
+    "clean_days_kept": 459,
+    "partial_days_flagged": 32,
+    "clean_total_kwh_measured": 5125.14
+  },
+  {
+    "house_id": "House3",
+    "raw_rows": 6994594,
+    "issues_rows_removed": 408627,
+    "outlier_rows_removed": 3206,
+    "valid_rows": 6582761,
+    "valid_rows_pct": 94.11,
+    "total_days_seen": 562,
+    "clean_days_kept": 513,
+    "partial_days_flagged": 49,
+    "clean_total_kwh_measured": 8433.69
+  },
+  {
+    "house_id": "House4",
+    "raw_rows": 6760511,
+    "issues_rows_removed": 67441,
+    "outlier_rows_removed": 16,
+    "valid_rows": 6693054,
+    "valid_rows_pct": 99.0,
+    "total_days_seen": 594,
+    "clean_days_kept": 535,
+    "partial_days_flagged": 59,
+    "clean_total_kwh_measured": 4940.98
+  },
+  {
+    "house_id": "House5",
+    "raw_rows": 7430755,
+    "issues_rows_removed": 425766,
+    "outlier_rows_removed": 28,
+    "valid_rows": 7004961,
+    "valid_rows_pct": 94.27,
+    "total_days_seen": 628,
+    "clean_days_kept": 553,
+    "partial_days_flagged": 75,
+    "clean_total_kwh_measured": 9416.08
+  },
+  {
+    "house_id": "House11",
+    "raw_rows": 4431541,
+    "issues_rows_removed": 40114,
+    "outlier_rows_removed": 8,
+    "valid_rows": 4391419,
+    "valid_rows_pct": 99.09,
+    "total_days_seen": 362,
+    "clean_days_kept": 342,
+    "partial_days_flagged": 20,
+    "clean_total_kwh_measured": 3721.55
+  }
+]

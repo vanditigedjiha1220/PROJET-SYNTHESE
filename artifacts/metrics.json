@@ -1,0 +1,200 @@
+{
+  "mlp_training": {
+    "best_epoch": 52,
+    "best_val_rmse": 4.7787
+  },
+  "models": {
+    "LinearRegression": {
+      "daily_1step": {
+        "mae": 2.3904,
+        "rmse": 3.2868,
+        "r2": 0.5992
+      },
+      "monthly_1step": {
+        "mae": 24.381,
+        "rmse": 30.3732,
+        "r2": 0.9117,
+        "n_months": 26
+      },
+      "daily_rollout_multimonth": {
+        "mae": 5.2562,
+        "rmse": 6.1493,
+        "r2": -0.4028
+      },
+      "monthly_rollout_multimonth": {
+        "mae": 105.2609,
+        "rmse": 120.2099,
+        "r2": -0.3831,
+        "n_months": 26
+      }
+    },
+    "MLP_PyTorch": {
+      "daily_1step": {
+        "mae": 2.3621,
+        "rmse": 3.224,
+        "r2": 0.6144
+      },
+      "monthly_1step": {
+        "mae": 25.1346,
+        "rmse": 34.1829,
+        "r2": 0.8882,
+        "n_months": 26
+      },
+      "daily_rollout_multimonth": {
+        "mae": 3.8357,
+        "rmse": 4.8232,
+        "r2": 0.137
+      },
+      "monthly_rollout_multimonth": {
+        "mae": 67.2434,
+        "rmse": 86.9208,
+        "r2": 0.2769,
+        "n_months": 26
+      }
+    },
+    "RandomForest": {
+      "daily_1step": {
+        "mae": 2.1802,
+        "rmse": 3.1193,
+        "r2": 0.639
+      },
+      "monthly_1step": {
+        "mae": 22.3949,
+        "rmse": 29.8757,
+        "r2": 0.9146,
+        "n_months": 26
+      },
+      "daily_rollout_multimonth": {
+        "mae": 3.7441,
+        "rmse": 4.8438,
+        "r2": 0.1296
+      },
+      "monthly_rollout_multimonth": {
+        "mae": 69.3231,
+        "rmse": 86.8519,
+        "r2": 0.278,
+        "n_months": 26
+      }
+    }
+  },
+  "per_house_test_1step": {
+    "LinearRegression": {
+      "House1": {
+        "mae": 2.3502,
+        "rmse": 3.5347,
+        "r2": 0.4474
+      },
+      "House11": {
+        "mae": 3.2814,
+        "rmse": 3.7257,
+        "r2": -0.1346
+      },
+      "House2": {
+        "mae": 3.7186,
+        "rmse": 4.7915,
+        "r2": 0.3614
+      },
+      "House3": {
+        "mae": 2.0436,
+        "rmse": 2.6474,
+        "r2": 0.6474
+      },
+      "House4": {
+        "mae": 1.1679,
+        "rmse": 1.3441,
+        "r2": -0.3748
+      },
+      "House5": {
+        "mae": 2.2763,
+        "rmse": 3.0523,
+        "r2": 0.5501
+      }
+    },
+    "MLP_PyTorch": {
+      "House1": {
+        "mae": 1.8111,
+        "rmse": 2.4203,
+        "r2": 0.7409
+      },
+      "House11": {
+        "mae": 3.6561,
+        "rmse": 4.2986,
+        "r2": -0.5104
+      },
+      "House2": {
+        "mae": 3.5632,
+        "rmse": 4.8131,
+        "r2": 0.3556
+      },
+      "House3": {
+        "mae": 2.7427,
+        "rmse": 3.4674,
+        "r2": 0.3951
+      },
+      "House4": {
+        "mae": 1.0838,
+        "rmse": 1.2747,
+        "r2": -0.2364
+      },
+      "House5": {
+        "mae": 1.9923,
+        "rmse": 2.5027,
+        "r2": 0.6975
+      }
+    },
+    "RandomForest": {
+      "House1": {
+        "mae": 2.0855,
+        "rmse": 3.1124,
+        "r2": 0.5716
+      },
+      "House11": {
+        "mae": 3.2771,
+        "rmse": 3.7728,
+        "r2": -0.1635
+      },
+      "House2": {
+        "mae": 3.3933,
+        "rmse": 4.7798,
+        "r2": 0.3645
+      },
+      "House3": {
+        "mae": 2.0802,
+        "rmse": 2.6401,
+        "r2": 0.6493
+      },
+      "House4": {
+        "mae": 0.8516,
+        "rmse": 1.0152,
+        "r2": 0.2157
+      },
+      "House5": {
+        "mae": 1.961,
+        "rmse": 2.6549,
+        "r2": 0.6596
+      }
+    }
+  },
+  "rf_feature_importances": {
+    "hist_agg_7d": 0.4235,
+    "est_apps_kwh": 0.2706,
+    "hist_lag_1d": 0.0524,
+    "hist_residual_30d": 0.0427,
+    "est_heavy_kwh": 0.0322,
+    "hist_agg_30d": 0.0251,
+    "est_other_kwh": 0.0236,
+    "n_active_appliances": 0.0208,
+    "doy_cos": 0.0192,
+    "est_cyclic_kwh": 0.0167,
+    "total_app_hours_on": 0.0165,
+    "hist_agg_std_30d": 0.0163,
+    "hist_lag_7d": 0.0127,
+    "doy_sin": 0.0095,
+    "dow_sin": 0.0048,
+    "max_active_power_w": 0.0043,
+    "dow_cos": 0.0031,
+    "month_cos": 0.0028,
+    "month_sin": 0.0019,
+    "is_weekend": 0.0013
+  }
+}

@@ -1,0 +1,299 @@
+{
+  "feature_cols": [
+    "hist_agg_7d",
+    "hist_agg_30d",
+    "hist_agg_std_30d",
+    "hist_residual_30d",
+    "hist_lag_1d",
+    "hist_lag_7d",
+    "est_apps_kwh",
+    "est_heavy_kwh",
+    "est_cyclic_kwh",
+    "est_other_kwh",
+    "total_app_hours_on",
+    "n_active_appliances",
+    "max_active_power_w",
+    "month_sin",
+    "month_cos",
+    "doy_sin",
+    "doy_cos",
+    "dow_sin",
+    "dow_cos",
+    "is_weekend"
+  ],
+  "target_col": "agg_kwh",
+  "split_dates": {
+    "House1": {
+      "train_end": "2014-11-23",
+      "val_end": "2015-02-16",
+      "test_start": "2015-02-17",
+      "test_end": "2015-07-09",
+      "n_train": 359,
+      "n_val": 83,
+      "n_test": 111
+    },
+    "House11": {
+      "train_end": "2015-02-02",
+      "val_end": "2015-03-28",
+      "test_start": "2015-03-29",
+      "test_end": "2015-06-29",
+      "n_train": 222,
+      "n_val": 51,
+      "n_test": 69
+    },
+    "House2": {
+      "train_end": "2014-11-23",
+      "val_end": "2015-02-05",
+      "test_start": "2015-02-06",
+      "test_end": "2015-05-27",
+      "n_train": 298,
+      "n_val": 69,
+      "n_test": 92
+    },
+    "House3": {
+      "train_end": "2014-11-12",
+      "val_end": "2015-01-30",
+      "test_start": "2015-01-31",
+      "test_end": "2015-06-01",
+      "n_train": 333,
+      "n_val": 77,
+      "n_test": 103
+    },
+    "House4": {
+      "train_end": "2014-11-22",
+      "val_end": "2015-02-12",
+      "test_start": "2015-02-13",
+      "test_end": "2015-07-06",
+      "n_train": 348,
+      "n_val": 80,
+      "n_test": 107
+    },
+    "House5": {
+      "train_end": "2014-11-22",
+      "val_end": "2015-02-17",
+      "test_start": "2015-02-18",
+      "test_end": "2015-07-05",
+      "n_train": 359,
+      "n_val": 83,
+      "n_test": 111
+    }
+  },
+  "appliance_metadata": {
+    "House1_App1": {
+      "nominal_w": 74.04740608740371,
+      "category": "cyclic_baseload"
+    },
+    "House1_App2": {
+      "nominal_w": 47.09455195882443,
+      "category": "cyclic_baseload"
+    },
+    "House1_App3": {
+      "nominal_w": 72.04562025048159,
+      "category": "cyclic_baseload"
+    },
+    "House1_App4": {
+      "nominal_w": 442.2832459878846,
+      "category": "intermittent_medium"
+    },
+    "House1_App5": {
+      "nominal_w": 458.1988848831429,
+      "category": "intermittent_medium"
+    },
+    "House1_App6": {
+      "nominal_w": 1408.5018421337802,
+      "category": "intermittent_heavy"
+    },
+    "House1_App7": {
+      "nominal_w": 29.1234712495008,
+      "category": "intermittent_medium"
+    },
+    "House1_App8": {
+      "nominal_w": 31.606072608843952,
+      "category": "cyclic_baseload"
+    },
+    "House1_App9": {
+      "nominal_w": 1017.3874546139549,
+      "category": "intermittent_heavy"
+    },
+    "House11_App1": {
+      "nominal_w": 44.52060292639865,
+      "category": "cyclic_baseload"
+    },
+    "House11_App2": {
+      "nominal_w": 80.62833249636782,
+      "category": "cyclic_baseload"
+    },
+    "House11_App3": {
+      "nominal_w": 250.1687622120284,
+      "category": "intermittent_medium"
+    },
+    "House11_App4": {
+      "nominal_w": 420.47359543960675,
+      "category": "intermittent_medium"
+    },
+    "House11_App5": {
+      "nominal_w": 11.563506782076857,
+      "category": "cyclic_baseload"
+    },
+    "House11_App6": {
+      "nominal_w": 436.461245968443,
+      "category": "intermittent_medium"
+    },
+    "House11_App7": {
+      "nominal_w": 1744.0663022820224,
+      "category": "intermittent_heavy"
+    },
+    "House11_App8": {
+      "nominal_w": 11.296119559923165,
+      "category": "always_on_standby"
+    },
+    "House11_App9": {
+      "nominal_w": 19.89107874200309,
+      "category": "cyclic_baseload"
+    },
+    "House2_App1": {
+      "nominal_w": 89.3294413574605,
+      "category": "cyclic_baseload"
+    },
+    "House2_App2": {
+      "nominal_w": 384.58425839664164,
+      "category": "intermittent_medium"
+    },
+    "House2_App3": {
+      "nominal_w": 773.5299638198339,
+      "category": "intermittent_medium"
+    },
+    "House2_App4": {
+      "nominal_w": 43.2431200976408,
+      "category": "intermittent_medium"
+    },
+    "House2_App5": {
+      "nominal_w": 292.3002471974543,
+      "category": "intermittent_medium"
+    },
+    "House2_App6": {
+      "nominal_w": 513.2253508168684,
+      "category": "intermittent_medium"
+    },
+    "House2_App7": {
+      "nominal_w": 15.991528054182135,
+      "category": "intermittent_medium"
+    },
+    "House2_App8": {
+      "nominal_w": 2237.824979695316,
+      "category": "intermittent_heavy"
+    },
+    "House2_App9": {
+      "nominal_w": 58.44533131948078,
+      "category": "intermittent_medium"
+    },
+    "House3_App1": {
+      "nominal_w": 807.4003443556635,
+      "category": "intermittent_heavy"
+    },
+    "House3_App2": {
+      "nominal_w": 100.91931418826664,
+      "category": "cyclic_baseload"
+    },
+    "House3_App3": {
+      "nominal_w": 88.65462905999651,
+      "category": "cyclic_baseload"
+    },
+    "House3_App4": {
+      "nominal_w": 1259.130102211459,
+      "category": "intermittent_heavy"
+    },
+    "House3_App5": {
+      "nominal_w": 1062.7465793435063,
+      "category": "intermittent_heavy"
+    },
+    "House3_App6": {
+      "nominal_w": 493.0936598298899,
+      "category": "intermittent_medium"
+    },
+    "House3_App7": {
+      "nominal_w": 140.60207516097552,
+      "category": "cyclic_baseload"
+    },
+    "House3_App8": {
+      "nominal_w": 268.73252723963446,
+      "category": "intermittent_medium"
+    },
+    "House3_App9": {
+      "nominal_w": 1390.0494823861877,
+      "category": "intermittent_heavy"
+    },
+    "House4_App1": {
+      "nominal_w": 50.602773630548654,
+      "category": "cyclic_baseload"
+    },
+    "House4_App2": {
+      "nominal_w": 139.84842998888698,
+      "category": "cyclic_baseload"
+    },
+    "House4_App3": {
+      "nominal_w": 125.64636119444316,
+      "category": "cyclic_baseload"
+    },
+    "House4_App4": {
+      "nominal_w": 1094.5085951930728,
+      "category": "intermittent_heavy"
+    },
+    "House4_App5": {
+      "nominal_w": 1007.513540178253,
+      "category": "intermittent_heavy"
+    },
+    "House4_App6": {
+      "nominal_w": 16.91754710571127,
+      "category": "always_on_standby"
+    },
+    "House4_App7": {
+      "nominal_w": 63.8459628271937,
+      "category": "cyclic_baseload"
+    },
+    "House4_App8": {
+      "nominal_w": 820.2928517611748,
+      "category": "intermittent_medium"
+    },
+    "House4_App9": {
+      "nominal_w": 1715.232899660953,
+      "category": "intermittent_heavy"
+    },
+    "House5_App1": {
+      "nominal_w": 108.72583321492107,
+      "category": "cyclic_baseload"
+    },
+    "House5_App2": {
+      "nominal_w": 731.7582424295441,
+      "category": "intermittent_medium"
+    },
+    "House5_App3": {
+      "nominal_w": 283.22661228633973,
+      "category": "intermittent_medium"
+    },
+    "House5_App4": {
+      "nominal_w": 203.1292947672538,
+      "category": "intermittent_medium"
+    },
+    "House5_App5": {
+      "nominal_w": 54.90206517985464,
+      "category": "always_on_standby"
+    },
+    "House5_App6": {
+      "nominal_w": 76.18305057358627,
+      "category": "cyclic_baseload"
+    },
+    "House5_App7": {
+      "nominal_w": 351.99865851410146,
+      "category": "intermittent_medium"
+    },
+    "House5_App8": {
+      "nominal_w": 2220.127924494902,
+      "category": "intermittent_heavy"
+    },
+    "House5_App9": {
+      "nominal_w": 1317.426181055925,
+      "category": "intermittent_heavy"
+    }
+  }
+}
